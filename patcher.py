@@ -11,7 +11,7 @@ REPLACEMENTS = {
     "VMware Virtual SVGA 3D Graphics Adapter": "NVIDIA GeForce GTX 1660 SUPER",
     "Software\\VMware, Inc.\\VMware SVGA": "Software\\NVIDIA, Inc.\\NVIDIA GPU",
     
-    "VMware SVGA 3DDevAPI Loader": "GTX 1660 SUPERDevAPI Loader",
+    "VMware SVGA 3DDevAPI Loader": "NVIDIA Corp DevAPI Loader",
     "VMware SVGA 3D": "GTX 1660 SUPER",
     "VMware, Inc.": "NVIDIA, Inc.",
     "VMware SVGA": "NVIDIA GPU",
