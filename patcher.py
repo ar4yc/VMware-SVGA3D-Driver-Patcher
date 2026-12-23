@@ -2,12 +2,6 @@
 import os
 
 REPLACEMENTS = {
-    r"D:\build\ob\bora-24995795\gallium3d\svga\build_x86_64\src\gallium\winsys\vmware\wddm\vm3dgl64.pdb": 
-        r"D:\build\ob\nvda-24995795\gallium3d\nv3d\build_x86_64\src\gallium\winsys\nvidia\wddm\nv3dgl64.pdb",
-        
-    r"D:\build\ob\bora-24995795\gallium3d\svga\build_x86\src\gallium\winsys\vmware\wddm\vm3dgl.pdb": 
-        r"D:\build\ob\nvda-24995795\gallium3d\nv3d\build_x86_64\src\gallium\winsys\nvidia\wddm\nv3dgl.pdb",
-        
     "VMware Virtual SVGA 3D Graphics Adapter": "NVIDIA GeForce RTX 2070 SUPER",
     "Software\\VMware, Inc.\\VMware SVGA": "Software\\NVIDIA, Inc.\\NVIDIA GPU",
     
