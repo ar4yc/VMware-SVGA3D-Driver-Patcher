@@ -8,11 +8,11 @@ REPLACEMENTS = {
     r"D:\build\ob\bora-24995795\gallium3d\svga\build_x86\src\gallium\winsys\vmware\wddm\vm3dgl.pdb": 
         r"D:\build\ob\nvda-24995795\gallium3d\nv3d\build_x86_64\src\gallium\winsys\nvidia\wddm\nv3dgl.pdb",
         
-    "VMware Virtual SVGA 3D Graphics Adapter": "NVIDIA GeForce GTX 1660 SUPER",
+    "VMware Virtual SVGA 3D Graphics Adapter": "NVIDIA GeForce RTX 2070 SUPER",
     "Software\\VMware, Inc.\\VMware SVGA": "Software\\NVIDIA, Inc.\\NVIDIA GPU",
     
     "VMware SVGA 3DDevAPI Loader": "NVIDIA Corp DevAPI Loader",
-    "VMware SVGA 3D": "GTX 1660 SUPER",
+    "VMware SVGA 3D": "RTX 2070 SUPER",
     "VMware, Inc.": "NVIDIA, Inc.",
     "VMware SVGA": "NVIDIA GPU",
 }
