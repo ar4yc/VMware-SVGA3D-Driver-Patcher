@@ -5,5 +5,5 @@
 * ~~Change VMware backport address~~
 * ~~Spoof Supported Technologies~~
 * Patching compilator pathes
-* ~~Change dll names~~
+* ~~Change drivers names~~
 * ~~Delete unnecessary dll~~
