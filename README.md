@@ -1,9 +1,9 @@
 ## VMware SVGA 3D Driver Patcher
 
-### What this script do:
+### What this script does:
 * Spoof Info
 * ~~Change VMware backport address~~
 * ~~Spoof Supported Technologies~~
-* ~~Patching compilator pathes~~
-* ~~Change drivers names~~
-* ~~Delete unnecessary dll~~
+* ~~Patching compiler paths~~
+* ~~Change driver names~~
+* ~~Delete unnecessary DLLs~~
